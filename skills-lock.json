@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "skills": {
+    "sgds-components": {
+      "source": "govtechsg/sgds-web-component",
+      "sourceType": "github",
+      "computedHash": "3bac697a6b6142435847d5547c80142d1a2f0b11e70347e115e532c8ee6b5e1c"
+    },
+    "sgds-data-visualisation": {
+      "source": "govtechsg/sgds-web-component",
+      "sourceType": "github",
+      "computedHash": "c57b327ba1f534ea0f339fb76c4aef64c3778dd697e9e79ecffc74ae6a83e1da"
+    },
+    "sgds-forms": {
+      "source": "govtechsg/sgds-web-component",
+      "sourceType": "github",
+      "computedHash": "2c8a7c1014764269dc18024228861ba5746ff7f14829a4f5d1985baf4d868bc2"
+    },
+    "sgds-getting-started": {
+      "source": "govtechsg/sgds-web-component",
+      "sourceType": "github",
+      "computedHash": "60a1df79c5833873b4f42f11e9a7eb4d76a6c00ad9f46003bfaa80d049357c27"
+    },
+    "sgds-pattern-block-templates": {
+      "source": "govtechsg/sgds-web-component",
+      "sourceType": "github",
+      "computedHash": "df76a6fdd8cf0286a27fa93ce6a73424eb5729911e3c9750334f25db8148a44c"
+    },
+    "sgds-pattern-page-templates": {
+      "source": "govtechsg/sgds-web-component",
+      "sourceType": "github",
+      "computedHash": "e2614d0d49ffd7b436fa36a17325adda6113346187a677eb6212df094eb7bcec"
+    },
+    "sgds-theming": {
+      "source": "govtechsg/sgds-web-component",
+      "sourceType": "github",
+      "computedHash": "68bb8a1d43c6a5816beac980543d6f59fcfd852894a1d18853a0e6cc7a09a850"
+    },
+    "sgds-utilities": {
+      "source": "govtechsg/sgds-web-component",
+      "sourceType": "github",
+      "computedHash": "90649479c595ee8f8d3c24a32a1f5acd9400c61f28159ddc4e20008b7e9421ef"
+    },
+    "sgds-workflow": {
+      "source": "govtechsg/sgds-web-component",
+      "sourceType": "github",
+      "computedHash": "a33259f003ef12b06410216240782d8d68ed03b70ee98b675341520a78102bc6"
+    },
+    "sgds-writing": {
+      "source": "govtechsg/sgds-web-component",
+      "sourceType": "github",
+      "computedHash": "ffc7f90c04faf04ae08fe1b9846428c77f3be9ac40bd83f5741a2685d1e6ab37"
+    }
+  }
+}
