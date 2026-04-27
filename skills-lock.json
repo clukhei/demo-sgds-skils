@@ -4,12 +4,12 @@
     "sgds-blocks": {
       "source": "govtechsg/sgds-web-component",
       "sourceType": "github",
-      "computedHash": "b7a09113fb335400f30348f9b70ea632de22f731a06671bd545ac4eeb2b80493"
+      "computedHash": "65db9016c8555a810e64fc9484cdd201433875096c57f88c69eb0c15e521e453"
     },
     "sgds-components": {
       "source": "govtechsg/sgds-web-component",
       "sourceType": "github",
-      "computedHash": "3bac697a6b6142435847d5547c80142d1a2f0b11e70347e115e532c8ee6b5e1c"
+      "computedHash": "88cd570b0b4a7b87009504c5f8f6490bb33a4a54d2b9c01fd71f1cee0114ad14"
     },
     "sgds-data-visualisation": {
       "source": "govtechsg/sgds-web-component",
@@ -24,7 +24,7 @@
     "sgds-getting-started": {
       "source": "govtechsg/sgds-web-component",
       "sourceType": "github",
-      "computedHash": "60a1df79c5833873b4f42f11e9a7eb4d76a6c00ad9f46003bfaa80d049357c27"
+      "computedHash": "db91ec394f4a8887fc18bb6a7c4b694dbd508261eef24d62e184c81a0ce27b05"
     },
     "sgds-pattern-block-templates": {
       "source": "govtechsg/sgds-web-component",
@@ -39,7 +39,12 @@
     "sgds-patterns": {
       "source": "govtechsg/sgds-web-component",
       "sourceType": "github",
-      "computedHash": "535f60b64c4d6c18a969de8548697663d8d074284fb48b1976be22076e809b10"
+      "computedHash": "eb35e9c3947941f3c3b8c976154a50449fc119055425df75607f23c6e3b55797"
+    },
+    "sgds-templates": {
+      "source": "govtechsg/sgds-web-component",
+      "sourceType": "github",
+      "computedHash": "266ab8c0103cb74b045ec8da370cb9e2f3cbeb07d33b83592d9d089145cc7534"
     },
     "sgds-theming": {
       "source": "govtechsg/sgds-web-component",
@@ -49,12 +54,12 @@
     "sgds-utilities": {
       "source": "govtechsg/sgds-web-component",
       "sourceType": "github",
-      "computedHash": "90649479c595ee8f8d3c24a32a1f5acd9400c61f28159ddc4e20008b7e9421ef"
+      "computedHash": "228ad3e8ca0dc30c496e1e0d297815c9264c3945adf796e27b79b0e5ee3c8a53"
     },
     "sgds-workflow": {
       "source": "govtechsg/sgds-web-component",
       "sourceType": "github",
-      "computedHash": "319ec41db210827534cb4a1cf77e0afa8eb2db6e62589a3fc5222fd9d2846375"
+      "computedHash": "0460b0dc149d43dde2078d2ac1ef70d019c2e8c7483d4aa1f619b69b3c31f3c4"
     },
     "sgds-writing": {
       "source": "govtechsg/sgds-web-component",
