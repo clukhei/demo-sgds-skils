@@ -1,6 +1,11 @@
 {
   "version": 1,
   "skills": {
+    "sgds-blocks": {
+      "source": "govtechsg/sgds-web-component",
+      "sourceType": "github",
+      "computedHash": "b7a09113fb335400f30348f9b70ea632de22f731a06671bd545ac4eeb2b80493"
+    },
     "sgds-components": {
       "source": "govtechsg/sgds-web-component",
       "sourceType": "github",
@@ -31,6 +36,11 @@
       "sourceType": "github",
       "computedHash": "e2614d0d49ffd7b436fa36a17325adda6113346187a677eb6212df094eb7bcec"
     },
+    "sgds-patterns": {
+      "source": "govtechsg/sgds-web-component",
+      "sourceType": "github",
+      "computedHash": "535f60b64c4d6c18a969de8548697663d8d074284fb48b1976be22076e809b10"
+    },
     "sgds-theming": {
       "source": "govtechsg/sgds-web-component",
       "sourceType": "github",
@@ -44,7 +54,7 @@
     "sgds-workflow": {
       "source": "govtechsg/sgds-web-component",
       "sourceType": "github",
-      "computedHash": "a33259f003ef12b06410216240782d8d68ed03b70ee98b675341520a78102bc6"
+      "computedHash": "319ec41db210827534cb4a1cf77e0afa8eb2db6e62589a3fc5222fd9d2846375"
     },
     "sgds-writing": {
       "source": "govtechsg/sgds-web-component",

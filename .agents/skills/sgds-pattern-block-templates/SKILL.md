@@ -47,8 +47,6 @@ See **[sgds-components](../sgds-components/SKILL.md)** for full installation det
 | Full detail view of a single event session: time, title, speaker, badges, description, profile | [Session Detail](#→-read-referencesession-detailmd) |
 | Search input + filter button + results count + data table for list and admin pages | [Table Filter](#→-read-referencetable-filtermd) |
 | Multi-field form with proper component sizing, grouping, and layout rules | [Form Patterns](#→-read-referenceform-patternsmd) |
-| Call to Action | [`call-to-action.stories.js`](https://raw.githubusercontent.com/GovTechSG/sgds-web-component/refs/heads/master/stories/blocks/call-to-action.stories.js) |
-| Form Sections | [`form.stories.js`](https://raw.githubusercontent.com/GovTechSG/sgds-web-component/refs/heads/master/stories/blocks/form.stories.js) |
 
 ---
 
